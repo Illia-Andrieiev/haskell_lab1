@@ -1,0 +1,48 @@
+cabal-version:       2.2
+
+name:                lab1
+version:             0.1.0.0
+-- synopsis:
+-- description:
+homepage:            https://github.com/Illia-Andrieiev/lab1#readme
+license:             BSD-3-Clause
+license-file:        LICENSE
+author:              Illia Andrieiev
+maintainer:          i.e.andreev2005@gmail.com
+copyright:           Illia
+category:            Web
+build-type:          Simple
+extra-source-files:  README.md
+                     CHANGELOG.md
+
+executable lab1
+  hs-source-dirs: src
+  main-is: Main.hs
+  build-depends: base >=4.7 && <5
+                 , mysql-haskell
+                 , io-streams
+                 , text
+                 , bytestring
+                 , process
+                 , time
+
+  default-language: Haskell2010
+  other-modules:
+      Database.Persistable
+      Database.Queries
+      Models.Author
+      Models.Resource
+
+  ghc-options:         -Wall
+                       -Wcompat
+                       -Widentities
+                       -Wincomplete-record-updates
+                       -Wincomplete-uni-patterns
+                       -Wmissing-export-lists
+                       -Wmissing-home-modules
+                       -Wpartial-fields
+                       -Wredundant-constraints
+
+source-repository head
+  type:     git
+  location: https://github.com/Illia-Andrieiev/lab1
